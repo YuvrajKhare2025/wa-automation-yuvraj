@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Versa Nova AI — Dashboard</title>
+    <title>WA Automation — Dashboard</title>
     <meta name="description"
         content="Manage your WhatsApp Business automation — chatbot rules, contacts, scheduled messages and analytics.">
     <meta name="theme-color" content="#0D4530">
@@ -19,11 +19,9 @@
     <aside class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <div class="logo">
-                <div class="logo-icon">
-                    <img src="/img/logo-icon.png" alt="Versa Nova AI" width="38" height="38">
-                </div>
+                <div class="logo-icon" data-icon="whatsapp" aria-hidden="true"></div>
                 <div class="logo-text">
-                    <span class="logo-title">Versa Nova AI</span>
+                    <span class="logo-title">WA Automation</span>
                     <span class="logo-subtitle" id="modeIndicator">Demo Mode</span>
                 </div>
             </div>
@@ -102,7 +100,7 @@
             aria-controls="sidebar">
             <span></span><span></span><span></span>
         </button>
-        <span class="mobile-title">Versa Nova AI</span>
+        <span class="mobile-title">WA Automation</span>
     </header>
 
     <div class="overlay" id="overlay" role="presentation"></div>
@@ -1237,7 +1235,8 @@
                         <h2 class="card-title"><span data-icon="calendar-clock" data-icon-class="icon-inline"
                                 aria-hidden="true"></span>Appointment Booking</h2>
                         <p class="card-note">Set your weekly working hours so customers can book real appointments right
-                            from WhatsApp. The chatbot checks these hours (and your Google Calendar, if connected)
+                            from WhatsApp. The chatbot checks these hours (and your Google Calendar ( coming soon ), if
+                            connected)
                             before offering or confirming any slot.</p>
 
                         <div class="toggle-group">
@@ -1329,16 +1328,20 @@
                 <div class="settings-panel" id="stab-calendar" role="tabpanel" aria-labelledby="tab-calendar">
                     <div class="card">
                         <h2 class="card-title"><span data-icon="calendar-clock" data-icon-class="icon-inline"
-                                aria-hidden="true"></span>Google Calendar</h2>
-                        <p class="card-note">Connect your Google Calendar to log every outreach send as an event,
+                                aria-hidden="true"></span>Google Calendar ( coming soon )</h2>
+                        <p class="card-note">Connect your Google Calendar ( coming soon ) to log every outreach send as
+                            an event,
                             schedule WhatsApp messages by creating an event titled
                             <code>WhatsApp: &lt;phone number&gt;</code> with the message in the description, and
-                            optionally skip sends while your calendar shows you're busy.</p>
+                            optionally skip sends while your calendar shows you're busy.
+                        </p>
                         <div id="calendarNotConfigured" style="display:none">
-                            <p style="color:var(--color-text-secondary)">Google Calendar isn't set up on this server
+                            <p style="color:var(--color-text-secondary)">Google Calendar ( coming soon ) isn't set up on
+                                this server
                                 yet. An administrator needs to add <code>GOOGLE_CALENDAR_CLIENT_ID</code>,
                                 <code>GOOGLE_CALENDAR_CLIENT_SECRET</code> and <code>GOOGLE_CALENDAR_REDIRECT_URI</code>
-                                to the server's environment.</p>
+                                to the server's environment.
+                            </p>
                         </div>
                         <div id="calendarStatus" aria-live="polite">
                             <p>Checking connection…</p>
@@ -1346,7 +1349,7 @@
                         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
                             <button class="btn btn-primary" id="calendarConnectBtn" type="button" style="display:none">
                                 <span class="btn-icon" data-icon="calendar-clock" aria-hidden="true"></span> Connect
-                                Google Calendar
+                                Google Calendar ( coming soon )
                             </button>
                             <button class="btn btn-secondary" id="calendarSyncBtn" type="button"
                                 style="display:none">Sync Now</button>
@@ -1703,7 +1706,7 @@
     <div class="toast-container" id="toastContainer" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="js/chart.umd.min.js"></script>
-    <script src="js/icons.js"></script>
+    <script src="js/icons.js?v=20261126_wa"></script>
     <script src="js/app.js?v=20261015_5"></script>
 </body>
 

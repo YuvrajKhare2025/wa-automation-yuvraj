@@ -1203,7 +1203,7 @@ async function getAllSettings(userId) {
     return settings;
 }
 
-// ─── Google Calendar Helpers ────────────────────────────────
+// ─── Google Calendar ( coming soon ) Helpers ────────────────────────────────
 
 async function saveGoogleCalendarTokens(userId, tokens) {
     const existing = await queryGet('SELECT calendar_id, check_availability FROM google_calendar_accounts WHERE user_id = $1', [userId]);
@@ -1500,7 +1500,7 @@ module.exports = {
     getCrmAnalytics,
     addCrmActivity,
     getCrmActivities,
-    // Google Calendar
+    // Google Calendar ( coming soon )
     saveGoogleCalendarTokens,
     getGoogleCalendarAccount,
     getAllConnectedCalendarUserIds,

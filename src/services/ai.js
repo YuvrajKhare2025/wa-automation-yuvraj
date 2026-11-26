@@ -149,7 +149,7 @@ function buildTools({ bookingEnabled, hasProducts }) {
     if (bookingEnabled) {
         decls.push({
             name: 'check_availability',
-            description: 'Look up real, currently-open appointment slots for this business (already accounting for appointment length, buffer time, existing bookings, and Google Calendar). Always call this before offering or confirming any specific date/time — never guess or invent slots.',
+            description: 'Look up real, currently-open appointment slots for this business (already accounting for appointment length, buffer time, existing bookings, and Google Calendar ( coming soon )). Always call this before offering or confirming any specific date/time — never guess or invent slots.',
             parameters: {
                 type: 'OBJECT',
                 properties: {
@@ -395,7 +395,7 @@ async function generateReplyWithTools({ userId, phone, contactName, systemInstru
         try {
             const finalResp = await callModel(false);
             text = extractText(finalResp);
-        } catch (_) {}
+        } catch (_) { }
     }
     if (!text || !String(text).trim()) {
         if (productToSend) {
